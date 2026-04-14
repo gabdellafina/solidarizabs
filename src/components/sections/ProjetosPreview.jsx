@@ -58,7 +58,7 @@ export default function ProjetosPreview() {
           style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
         >
           {approved.map((ong) => (
-            <div key={ong.id} className="snap-start w-[220px] md:w-[250px] flex-shrink-0">
+            <div key={ong.id} className="snap-start w-[220px] md:w-[250px] shrink-0">
               <OngCard ong={ong} />
             </div>
           ))}
@@ -66,7 +66,7 @@ export default function ProjetosPreview() {
 
         {/* Botão ver todos */}
         <div className="text-center mt-8">
-          <Button onClick={() => navigate('/projetos')}>
+          <Button className={'hover:cursor-grab'} onClick={() => navigate('/projetos')}>
             Ver todos os projetos <ArrowRight size={14} />
           </Button>
         </div>

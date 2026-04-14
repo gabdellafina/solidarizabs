@@ -37,9 +37,9 @@ export default function Header() {
 
         <nav className="hidden md:flex items-center gap-1">
           {/* Ordem invertida: Projetos primeiro, depois Como Funciona */}
-          <button onClick={() => handleScroll('projetos-preview')} className="px-3 py-2 text-sm font-medium text-gray-600 hover:text-[#4C8BF5] rounded-lg hover:bg-blue-50 transition-colors">Projetos</button>
-          <button onClick={() => handleScroll('como-funciona')} className="px-3 py-2 text-sm font-medium text-gray-600 hover:text-[#4C8BF5] rounded-lg hover:bg-blue-50 transition-colors">Como Funciona</button>
-          <button onClick={() => handleScroll('sobre')} className="px-3 py-2 text-sm font-medium text-gray-600 hover:text-[#4C8BF5] rounded-lg hover:bg-blue-50 transition-colors">Sobre</button>
+          <button onClick={() => handleScroll('projetos-preview')} className="px-3 py-2 text-sm font-medium text-gray-600 hover:text-[#4C8BF5] rounded-lg hover:bg-blue-50 transition-colors hover:cursor-grab">Projetos</button>
+          <button onClick={() => handleScroll('como-funciona')} className="px-3 py-2 text-sm font-medium text-gray-600 hover:text-[#4C8BF5] rounded-lg hover:bg-blue-50 transition-colors hover:cursor-grab">Como Funciona</button>
+          <button onClick={() => handleScroll('sobre')} className="px-3 py-2 text-sm font-medium text-gray-600 hover:text-[#4C8BF5] rounded-lg hover:bg-blue-50 transition-colors hover:cursor-grab">Sobre</button>
 
           {isLogged ? (
             <div className="flex items-center gap-2 ml-2">

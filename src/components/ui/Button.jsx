@@ -36,7 +36,7 @@ export default function Button({
       disabled={disabled || loading}
       className={clsx(
         'font-bold rounded-xl transition-all duration-200 inline-flex items-center justify-center gap-2',
-        'disabled:opacity-50 disabled:cursor-not-allowed',
+        'disabled:opacity-50 disabled:cursor-not-allowed hover:cursor-grab',
         variants[variant],
         sizes[size],
         className
